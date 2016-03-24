@@ -1,1 +1,1 @@
-Welcome to the gitbook-plugin-jazer wiki!
+Por ahora, más que documentación adicional estamos anotando aquí soluciones a problemas que nos surge durante el desarrollo
